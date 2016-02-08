@@ -1,6 +1,6 @@
 Welcome to the localdb-services wiki!
 
-Local database services handle all requests related to accessing data in local database. Below is the list of the exposed methods that can be accessed by other application/services through the WSDL. 
+Local database services handle all requests related to accessing data in local database. Below is the list of the exposed methods that can be accessed by other application/services through its WSDL. 
 
 1. readPerson(int personId)  
 
